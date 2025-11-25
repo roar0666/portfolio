@@ -1,0 +1,119 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "vermaniteshroar@gmail.com",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:vermaniteshroar@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+91 7235842003",
+        "icon": "/images/icon/call-icon.svg",
+        "link": "tel:+917235842003"
+      }
+    ],
+    "socialItems": [
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin-icon.svg",
+        "link": "https://linkedin.com/in/niteshvarma"
+      }
+    ]
+  },
+
+  "educationData": {
+    "education": [
+      {
+        "title": "Bachelor’s Degree in Computer Science",
+        "description": "Studied core computer science fundamentals including data structures, algorithms, web development, and software engineering."
+      },
+      {
+        "title": "Full-Stack Development (3+ Years Experience)",
+        "description": "Hands-on experience building real-world applications using React, Next.js, Vue.js, Node.js, PostgreSQL, Prisma, and modern UI frameworks."
+      },
+      {
+        "title": "Advanced UI/UX & Interaction Design",
+        "description": "Specialized in component systems, responsive layouts, animations, and human-centered product design."
+      }
+    ],
+
+    "skills": [
+      {
+        "name": "React",
+        "icon": "/images/logo/react.svg",
+        "rating": 5
+      },
+      {
+        "name": "Next.js",
+        "icon": "/images/logo/nextjs.svg",
+        "rating": 5
+      },
+      {
+        "name": "Vue.js",
+        "icon": "/images/logo/vue.svg",
+        "rating": 4
+      },
+      {
+        "name": "TypeScript",
+        "icon": "/images/home/education-skill/ts-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Node.js / Express",
+        "icon": "/images/home/education-skill/node-icon.svg",
+        "rating": 4
+      },
+      {
+        "name": "PostgreSQL / Prisma",
+        "icon": "/images/home/education-skill/db-icon.svg",
+        "rating": 4
+      },
+      {
+        "name": "Tailwind CSS",
+        "icon": "/images/home/education-skill/tailwind-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Framer Motion",
+        "icon": "/images/home/education-skill/framer-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Video.js",
+        "icon": "/images/home/education-skill/videojs-icon.svg",
+        "rating": 4
+      }
+    ]
+  },
+
+  "contactLinks": {
+    "socialLinks": [
+      {
+        "title": "GitHub",
+        "href": "https://github.com/niteshvarma"
+      },
+      {
+        "title": "LinkedIn",
+        "href": "https://linkedin.com/in/niteshvarma"
+      },
+      {
+        "title": "Instagram",
+        "href": "https://instagram.com"
+      }
+    ],
+    "contactInfo": [
+      {
+        "type": "email",
+        "label": "vermaniteshroar@gmail.com",
+        "link": "mailto:vermaniteshroar@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+91 7235842003",
+        "link": "tel:+917235842003"
+      }
+    ]
+  }
+}

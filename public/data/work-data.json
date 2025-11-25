@@ -1,0 +1,46 @@
+{
+  "workData": [
+    {
+      "image": "/images/work/peoplematters.png",
+      "title": "People Matters Website",
+      "client": "People Matters",
+      "slug": "https://www.peoplematters.in/",
+      "url": "https://www.peoplematters.in/"
+    },
+    {
+      "image": "/images/work/novo.png",
+      "title": "Novo Cinemas – Middle East Cinema Chain",
+      "client": "Novo Cinemas",
+      "slug": "https://www.novocinemas.com/",
+      "url": "https://www.novocinemas.com/"
+    },
+    {
+      "image": "/images/work/revivify.png",
+      "title": "Revivify – Luxury Resale Platform",
+      "client": "Revivify",
+      "slug": "https://www.revivify.com/",
+      "url": "https://www.revivify.com/"
+    },
+    {
+      "image": "/images/work/cinenpolis.png",
+      "title": "Cinépolis India – Movie Booking Website",
+      "client": "Cinépolis India",
+      "slug": "https://cinepolisindia.com/?cid=15",
+      "url": "https://cinepolisindia.com/?cid=15"
+    },
+    {
+      "image": "/images/work/eatout.png",
+      "title": "OT Eats – Outlook Traveller",
+      "client": "Outlook Traveller",
+      "slug": "https://oteats.outlooktraveller.com/",
+      "url": "https://oteats.outlooktraveller.com/"
+    },
+    {
+      "image": "/images/work/pmocctopus.png",
+      "title": "PM Octopus – AI Productivity Platform",
+      "client": "PM Octopus",
+      "slug": "https://pmoctopus.ai/",
+      "url": "https://pmoctopus.ai/"
+    }
+  ]
+}
